@@ -3,9 +3,11 @@
 
 ![Logo](https://raw.githubusercontent.com/Jerbvsjhs/NeteaseMcDencrypter/main/logo.png)
 ## 合作链接（点击跳转）
-[存档解密网页版 由ihaiming部署](https://mc.hm0.top/) 
+[kotiyaNH/save-decrypt](https://github.com/kotiyaNH/save-decrypt/) 
 
-[网页版项目 by ihaiming](https://github.com/ihaiming/NetEaseMC-Decryptor/)
+[存档解密网页版 ihaiming部署](https://mc.hm0.top/) 
+
+[网页版项目](https://github.com/ihaiming/NetEaseMC-Decryptor/)
 
 ## 运行参数
 输出LOGO 可多次调用,或与其他命令组合,优先级高于加解密操作
